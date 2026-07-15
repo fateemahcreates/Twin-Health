@@ -1,0 +1,131 @@
+.cycle-section {
+  max-width: 1400px;
+
+  margin: 0 auto;
+
+  padding: 120px 32px;
+}
+
+.section-header {
+  text-align: center;
+
+  max-width: 700px;
+
+  margin: 0 auto 80px;
+}
+
+.section-tag {
+  display: inline-block;
+
+  color: var(--secondary);
+
+  font-size: 0.85rem;
+
+  font-weight: 700;
+
+  letter-spacing: 2px;
+
+  margin-bottom: 20px;
+}
+
+.section-header h2 {
+  font-size: 3rem;
+
+  line-height: 1.1;
+
+  margin-bottom: 20px;
+
+  color: var(--text-primary);
+}
+
+.section-header p {
+  color: var(--text-secondary);
+
+  line-height: 1.8;
+
+  font-size: 1.1rem;
+}
+.phase-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 30px;
+}
+
+.phase-card {
+  background: rgba(255,255,255,.7);
+
+  backdrop-filter: blur(20px);
+
+  border: 1px solid rgba(255,255,255,.8);
+
+  border-radius: 32px;
+
+  padding: 36px;
+
+  transition: .3s ease;
+
+  box-shadow:
+    0 20px 50px rgba(15,23,42,.06);
+}
+.phase-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 25px 60px rgba(15,23,42,.12);
+}
+.phase-icon {
+  font-size: 2rem;
+
+  display: inline-block;
+
+  margin-bottom: 20px;
+}
+
+.phase-card h3 {
+  font-size: 1.5rem;
+
+  margin-bottom: 16px;
+
+  color: #0f172a;
+}
+
+.phase-card p {
+  color: #64748b;
+
+  line-height: 1.7;
+
+  margin-bottom: 24px;
+}
+
+.phase-card ul {
+  list-style: none;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 12px;
+}
+
+.phase-card li {
+  color: #334155;
+
+  font-weight: 500;
+}
+.menstrual-card {
+  border-top: 4px solid #f15b8d;
+}
+
+.follicular-card {
+  border-top: 4px solid #62d6c3;
+}
+
+.ovulation-card {
+  border-top: 4px solid #7c83fd;
+}
+
+.luteal-card {
+  border-top: 4px solid #f9b44d;
+}

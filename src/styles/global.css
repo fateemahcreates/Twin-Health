@@ -1,0 +1,22 @@
+:root {
+  --primary: #f15b8d;
+
+  --primary-light: #ffe4ec;
+
+  --secondary: #7c83fd;
+
+  --accent: #5dd6c0;
+
+  --background: #f8faff;
+
+  --surface: #ffffff;
+
+  --text: #18212f;
+
+  --text-light: #64748b;
+
+  --border: #e9edf5;
+}
+html {
+  scroll-behavior: smooth;
+}

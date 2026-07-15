@@ -1,0 +1,180 @@
+.navbar {
+  width: 100%;
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  background: rgba(255, 255, 255, 0.78);
+
+  backdrop-filter: blur(24px);
+
+  border-bottom: 1px solid rgba(255,255,255,.7);
+
+  box-shadow:
+    0 8px 30px rgba(15,23,42,.04);
+}
+
+.navbar-container {
+  max-width: 1400px;
+
+  margin: 0 auto;
+
+  height: 96px;
+
+  padding: 0 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  text-decoration: none;
+
+  font-size: 1.4rem;
+  font-weight: 800;
+
+  color: #0f172a;
+
+  letter-spacing: -0.5px;
+
+  transition: .3s ease;
+}
+
+.navbar-logo:hover {
+  opacity: .85;
+}
+
+/* =========================
+   NAV LINKS
+========================= */
+
+.navbar-links {
+  display: flex;
+
+  align-items: center;
+
+  gap: 42px;
+
+  list-style: none;
+}
+
+.navbar-links li {
+  position: relative;
+}
+
+.navbar-links a {
+  text-decoration: none;
+
+  color: #64748b;
+
+  font-size: .95rem;
+
+  font-weight: 600;
+
+  transition: .3s ease;
+}
+
+.navbar-links a:hover {
+  color: #0f172a;
+}
+
+/* Animated underline */
+
+.navbar-links a::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  bottom: -8px;
+
+  width: 0;
+
+  height: 2px;
+
+  border-radius: 999px;
+
+  background: linear-gradient(
+    135deg,
+    #f15b8d,
+    #7c83fd
+  );
+
+  transition: width .3s ease;
+}
+
+.navbar-links a:hover::after {
+  width: 100%;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.navbar-btn {
+  border: none;
+
+  padding: 14px 28px;
+
+  border-radius: 999px;
+
+  font-size: .95rem;
+  font-weight: 700;
+
+  color: white;
+
+  cursor: pointer;
+
+  background: linear-gradient(
+    135deg,
+    #f15b8d,
+    #ff7aa5
+  );
+
+  box-shadow:
+    0 15px 35px rgba(241,91,141,.25);
+
+  transition: all .3s ease;
+}
+
+.navbar-btn:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 20px 45px rgba(241,91,141,.35);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1024px) {
+
+  .navbar-links {
+    gap: 28px;
+  }
+
+}
+
+@media (max-width: 900px) {
+
+  .navbar-links {
+    display: none;
+  }
+
+  .navbar-container {
+    padding: 0 24px;
+  }
+
+}

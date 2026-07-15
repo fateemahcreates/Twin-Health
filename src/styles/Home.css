@@ -1,0 +1,20 @@
+.home-page {
+  min-height: 100vh;
+
+  background:
+radial-gradient(
+circle at top left,
+rgba(241,91,141,.15),
+transparent 40%
+),
+radial-gradient(
+circle at top right,
+rgba(124,131,253,.12),
+transparent 40%
+),
+linear-gradient(
+135deg,
+#fff8fb,
+#f7f6ff
+);
+}
